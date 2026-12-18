@@ -1,0 +1,28 @@
+# C++ / CMake build output
+build/
+cmake-build-*/
+*.o
+*.a
+*.dylib
+
+# clangd
+.cache/
+compile_commands.json
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Model weights, checkpoints, datasets: too big for git
+*.bin
+*.pt
+*.pth
+*.safetensors
+data/
+checkpoints/
+
+# macOS / editor
+.DS_Store
+.vscode/
